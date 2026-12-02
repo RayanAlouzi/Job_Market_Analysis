@@ -8,7 +8,7 @@ So I figured, I'm trying to get a job that works with data, so why not use data 
 
 ## Where the data came from
 
-I used a job postings dataset that I found here: [Google Drive folder](https://drive.google.com/drive/folders/1wz0WahI8JAzXjpPlANSDDlQcbtU5lLiy). It comes as 4 CSV files:
+I used a job postings dataset that I found here: [Google Drive folder](https://drive.google.com/drive/folders/1wz0WahI8JAzXjpPlANSDDlQcbtU5lLiy). It covers job postings from 2023 up to October 2026, so it's pretty recent. It comes as 4 CSV files:
 
 - `company_dim`: the companies
 - `skills_dim`: the skills
